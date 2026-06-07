@@ -1,0 +1,29 @@
+# Fake API Project
+
+A simple project that fetches data from a fake API and displays it on the webpage.
+
+## Features
+
+- Fetch API Data
+- Display Data on Screen
+- Handle Responses
+
+## Technologies Used
+
+- HTML
+- JavaScript
+
+## What I Learned
+
+- Fetch API
+- JSON Data
+- Promises
+- Async JavaScript
+
+## Purpose
+
+This project was built to practice working with APIs and handling external data.
+
+## Project Status
+
+Completed ✅
